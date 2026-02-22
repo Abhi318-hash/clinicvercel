@@ -1,0 +1,5 @@
+{
+  "name": "Live Patient Count",
+  "description": "A real-time patient counting app for crowded clinics.",
+  "requestFramePermissions": []
+}
